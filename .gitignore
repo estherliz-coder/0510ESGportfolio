@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+
+data/raw/
+data/interim/
+data/processed/*.csv
+data/processed/*.xlsx
+
+results/
+outputs/
+logs/
+
+月度数据/
+ESG评分及分歧数据.csv
+股票池.csv
